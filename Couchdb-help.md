@@ -9,5 +9,5 @@ Connect to http://localhost:5984/_utils . You will access to the Futon UI that a
 
 ## Links
 
-[[CouchDB official website|]]
+[[CouchDB official website|http://couchdb.org/]]
 [[CouchDB guide|http://guide.couchdb.org/]]
