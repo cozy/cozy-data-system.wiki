@@ -1,4 +1,4 @@
-API data
+### API data
 
 L'API data est utilisée pour retrouver des documents dont on connait l'id. Les méthodes et urls définies sont récapitulées dans le tableau.
 GET 	/data/exist/:id/ 	Test l'existence du document :id dans la base. Renvoie un objet JSON {exist: true/false}.
@@ -9,9 +9,14 @@ PUT 	/data/:id/ 	Met à jour le document d'id :id. L'ancienne version est écras
 PUT 	/data/upsert/:id/ 	Met à jour le document d'id :id si il existe, le crée sinon. Si le document existe déjà, le code 200 est renvoyé. Si il est créé, le code 201 est renvoyé avec {_id: :id}.
 DELETE 	/data/:id/ 	Supprime le document d'id :id de la base. Renvoie le code 204 en cas de succès, 404 si le document n'existe pas.
 PUT 	/data/merge/:id/ 	Ajoute ou modifie les champs dans body au format JSON au document d'id :id. Les autres champs ne sont pas modifiés. Renvoie le code 200 en cas de succès, 404 si le document n'existe pas.
-API request
+
+### API request
 
 L'API request est utilisée pour retrouver des documents en fonction de leurs propriétés. Elle se base sur les vues de CouchDB. Les méthodes et urls définies sont récpitulées dans le tableau.
 GET 	/request/:req_name/ 	Permet d'accèder à la vue de nom :req_name de CouchDB. FIXME Ne permet pas d'ajoutre des options pour le moment. Renvoie un tableau contenant les associations clef/valeur de la vue. renvoie le code 404 si la vue n'existe pas.
 PUT 	/request/:req_name/ 	Définir la vue de nom :req_name. Si la vue n'existe pas elle est créée, si elle existe elle est redéfinie. Une vue est composée d'une fonction map et d'une fonction reduce optionnelle. La définition d'une vue est contenu dans le corps de la requête au format JSON {map:<source de la fonction>,[reduce:<source de la fonction>]}.
 DELETE 	/request/:req_name/ 	FIXME Supprime la vue de nom :req_name. Renvoie 204 en cas de succès, 404 si la vue n'existe pas. 
+
+### API attachments
+
+### API index
