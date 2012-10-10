@@ -1,0 +1,1 @@
+[Data System Tests](https://github.com/mycozycloud/cozy-data-system/tree/master/test) and [JugglingDB Cozy Adapter tests](https://github.com/mycozycloud/jugglingdb-cozy-adapter/blob/master/tests.coffee) contains a lot of exemples of how to use data system through an http client or the adapter.
