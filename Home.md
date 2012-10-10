@@ -1,1 +1,3 @@
-Welcome to the cozy-data-system wiki!
+### [[Architecture]]
+
+### [[API]]
