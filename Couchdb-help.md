@@ -36,8 +36,39 @@ Start Couchdb with Python Supervisor :
 
     supervisorctl start couchdb
 
-## Common requests
+## Common requests (written with coffeescript)
 
+#### Get all doc of the same type
+
+    map = ->
+        emit doc._id, doc if doc.docType is "Note"
+
+#### Order docs with a given field and filter on this field
+
+    map = ->
+        emit doc.date, doc
+
+Query, get a doc for a given date :
+
+    query = 
+        key: mytimestamp
+
+Query, get a doc from a given date to another date :   
+
+    query = 
+        startkey: starttimestamp
+        endkey: endtimestamp
+
+#### Order docs by title and group them by category
+
+    map = ->
+        emit [doc.category, doc.title], doc
+
+Query, get all docs for a given category:
+
+    query = 
+        startkey: [category]
+        endkey: [category + "0"]
 
 ## Display data
 
