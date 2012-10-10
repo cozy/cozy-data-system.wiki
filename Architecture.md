@@ -7,7 +7,7 @@ The DS will also provide services like mail sending, pictures resizing...
 
 * Written with Coffeescript upon NodeJS
 * cradle is the client used to connect to Database.
-* request-json lib is the client used to connect to indexer.
+* request-json is the client used to connect to indexer.
 * Database is CouchDB
 * Indexer is a small tornado server that takes advantage of Whoosh to index data.
 * JugglingDB is used inside apps to connect to DS trough a specific adapter called jugglindb-cozy-adpater
