@@ -3,6 +3,10 @@
 The Data System is a layer between Cozy apps and services required by them. The main purpose of this is to allow the management of app permissions and pub/sub features. 
 The DS will also provide services like mail sending, pictures resizing...
 
+## Schema
+
+![Architecture Schema](http://blog.cozycloud.cc/assets/images/archi_data_system.png)
+
 ## Technos
 
 * Written with Coffeescript upon NodeJS
