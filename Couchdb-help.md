@@ -23,7 +23,7 @@ For specific installation see this [[link|http://wiki.apache.org/couchdb/Install
     chmod 0770 /usr/local/var/log/couchdb
     chmod 0770 /usr/local/var/run/couchdb
 
-Then use a daemon manager like upstart or supervisorsd. Here is an configuration file for supervisord :
+Then use a daemon manager like upstart or Python Supervisor. Here is an configuration file *couchdb.conf* for Python Supervisor :
 
     [program:couchdb]
     autorestart=true
@@ -32,6 +32,9 @@ Then use a daemon manager like upstart or supervisorsd. Here is an configuration
     environment=HOME=/usr/local/var/lib/couchdb
     redirect_stderr=true
 
+Start Couchdb with Python Supervisor :
+
+supervisorctl start couchdb
 
 ## Common requests
 
