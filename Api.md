@@ -37,9 +37,17 @@ Request API is used to retrieve documents depending on their properties through 
     DELETE /request/:req_name/      Delete view :req_name. Return 204 if it succeeds
 
 
-### API attachments
+### API data/attachments
 
-### API index
+    POST /data/:id/attachments/           Expect a file send through a multipart form.
+                                          Save this file as attachment of document :id
+                                          Form params:
+                                              name: Force the file name.
+    GET /data/:id/attachments/:name       Download file :name attached to document :id
+    DELETE /data/:id/attachments/:name    Remove file :name attached to document :id
+
+
+### API data/index
 
     POST /data/index/:id           Index given field for document :id
                                    Params:
