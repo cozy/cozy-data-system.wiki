@@ -2,17 +2,19 @@
 
 This api is used to manage data directly with 4 common operations : create, read, update and delete and utiliy functions like exist, find or merge.
 
--------------------------------------------------------------------------------------------
-GET  /data/exist/:id/ Test if document :id is in the DB. Answer: {exist: true/false}. 
+All data are written with JSON (request and response). 200 code is default success response. 404 is returned when corresponding document is not found and 500 is returned when server error occured. 
 
 -------------------------------------------------------------------------------------------
-GET 	/data/:id/ 	Récupère le document :id dans la base. Renvoie le document au format JSON si il existe, renvoie une erreur 404 sinon.
-POST 	/data/ 	Crée un nouveau document et choisit l'id. Le document est envoyé dans le corps au format JSON. Renvoie {_id:<id généré>}.
-POST	/data/:id/ 	Crée le document d'id :id. Le document est envoyé dans le corps au format JSON. Renvoie {_id: :id} en cas de succès, une erreur 409 sinon.
-PUT 	/data/:id/ 	Met à jour le document d'id :id. L'ancienne version est écrasée par la nouvelle version. Renvoie le code 200 en cas de succès, 404 si le document n'existe pas.
-PUT 	/data/upsert/:id/ 	Met à jour le document d'id :id si il existe, le crée sinon. Si le document existe déjà, le code 200 est renvoyé. Si il est créé, le code 201 est renvoyé avec {_id: :id}.
-DELETE 	/data/:id/ 	Supprime le document d'id :id de la base. Renvoie le code 204 en cas de succès, 404 si le document n'existe pas.
-PUT 	/data/merge/:id/ 	Ajoute ou modifie les champs dans body au format JSON au document d'id :id. Les autres champs ne sont pas modifiés. Renvoie le code 200 en cas de succès, 404 si le document n'existe pas.
+    GET /data/exist/:id/    Answer: {exist: true/false}. 
+    GET /data/:id/          Get document equal to ID.
+    POST /data/             Create a document and generate a new ID for it. 
+                            Doc is sent as reponse  {_id:<generated id>,...} with 201 as response code.
+    POST /data/:id/         Create document and assign it given ID.
+    PUT  /data/:id/ 	    Update document :id. Old version is fully overwrittend by the new one.
+    PUT  /data/upsert/:id/  Update or create, generate id automatically. 
+                            201 response code is send in case of creation.
+    DELETE /data/:id/       Delete document: id. 204 is returned when success occurs.
+    PUT /data/merge/:id/    Update document: id only for given fields.
 
 ### API request
 
