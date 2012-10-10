@@ -8,3 +8,5 @@
     sudo make install
     cd ..
     rm node-v0.8.9.tar.gz ; rm -rf node-v0.8.9
+
+[[NodeJS website|http://nodejs.org/]]
