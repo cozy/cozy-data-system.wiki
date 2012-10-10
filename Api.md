@@ -3,7 +3,7 @@
 This api is used to manage data directly with 4 common operations : create, read, update and delete and utiliy functions like exist, find or merge.
 
 -------------------------------------------------------------------------------------------
-| GET  | /data/exist/:id/ Test if document :id is in the DB. Answer: {exist: true/false}. |
+GET  /data/exist/:id/ Test if document :id is in the DB. Answer: {exist: true/false}. 
 -------------------------------------------------------------------------------------------
 GET 	/data/:id/ 	Récupère le document :id dans la base. Renvoie le document au format JSON si il existe, renvoie une erreur 404 sinon.
 POST 	/data/ 	Crée un nouveau document et choisit l'id. Le document est envoyé dans le corps au format JSON. Renvoie {_id:<id généré>}.
