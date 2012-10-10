@@ -34,7 +34,7 @@ Then use a daemon manager like upstart or Python Supervisor. Here is an configur
 
 Start Couchdb with Python Supervisor :
 
-supervisorctl start couchdb
+    supervisorctl start couchdb
 
 ## Common requests
 
