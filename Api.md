@@ -40,3 +40,12 @@ Request API is used to retrieve documents depending on their properties through 
 ### API attachments
 
 ### API index
+
+    POST /data/index/:id           Index given field for document :id
+                                   Params:
+                                        fields: An array of text fields that must be indexed.
+    POST /data/search/:type        Send the 10 documents that match the best given query
+                                   Params:
+                                        query: string search query
+    DELETE /data/index/:id         Remove indexation for document :id
+    DELETE /data/index/clear-all/  Clear all indexes
