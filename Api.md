@@ -4,7 +4,6 @@ This api is used to manage data directly with 4 common operations : create, read
 
 All data are written with JSON (request and response). 200 code is default success response. 404 is returned when corresponding document is not found and 500 is returned when server error occured. 
 
--------------------------------------------------------------------------------------------
     GET /data/exist/:id/    Answer: {exist: true/false}. 
     GET /data/:id/          Get document equal to ID.
     POST /data/             Create a document and generate a new ID for it. 
