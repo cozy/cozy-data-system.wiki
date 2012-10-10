@@ -17,10 +17,25 @@ All data are written with JSON (request and response). 200 code is default succe
 
 ### API request
 
-L'API request est utilisée pour retrouver des documents en fonction de leurs propriétés. Elle se base sur les vues de CouchDB. Les méthodes et urls définies sont récpitulées dans le tableau.
-GET 	/request/:req_name/ 	Permet d'accèder à la vue de nom :req_name de CouchDB. FIXME Ne permet pas d'ajoutre des options pour le moment. Renvoie un tableau contenant les associations clef/valeur de la vue. renvoie le code 404 si la vue n'existe pas.
-PUT 	/request/:req_name/ 	Définir la vue de nom :req_name. Si la vue n'existe pas elle est créée, si elle existe elle est redéfinie. Une vue est composée d'une fonction map et d'une fonction reduce optionnelle. La définition d'une vue est contenu dans le corps de la requête au format JSON {map:<source de la fonction>,[reduce:<source de la fonction>]}.
-DELETE 	/request/:req_name/ 	FIXME Supprime la vue de nom :req_name. Renvoie 204 en cas de succès, 404 si la vue n'existe pas. 
+Request API is used to retrieve documents depending on their properties through CouchDB views.
+
+   POST /request/:req_name/        Return requests result. 
+                                   Return a table key/value given by corresponding CouchDB view.
+                                   Params:
+                                       key: returns only documents for this key
+                                       limit: number of documents returned
+                                       skip: number of documents to skip
+                                       startkey: returns only documents since this key
+                                       endkey: returns only documents until this key
+
+    PUT /request/:req_name/        Create or update view corresponding to request name.
+                                   Params:
+                                       map: map function
+                                       reduce: reduce function (optional)
+    PUT /request/:req_name/destroy Delete all docs that should be returned by this request. 
+                                   Accept same params as POST /request/:req_name
+    DELETE /request/:req_name/      Delete view :req_name. Return 204 if it succeeds
+
 
 ### API attachments
 
