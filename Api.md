@@ -19,7 +19,7 @@ All data are written with JSON (request and response). 200 code is default succe
 
 Request API is used to retrieve documents depending on their properties through CouchDB views.
 
-   POST /request/:req_name/         Return requests result. 
+    POST /request/:req_name/        Return requests result. 
                                     Return a table key/value given by corresponding CouchDB view.
                                     Params:
                                        key: returns only documents for this key
