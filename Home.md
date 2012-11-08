@@ -1,3 +1,11 @@
+## What is the Data System ?
+
+The data system is the entry point for storing and retrieving data and files. This is the layer between Cozy applications and database
+
+## Why is the Data System ?
+
+It makes everything easier by providing a single API for all your data access and allows Cozy to manage efficiently permissions allowed to applications.
+
 ## How to use it ?
 
 ### [[API]]
