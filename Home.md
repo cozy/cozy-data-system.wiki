@@ -1,6 +1,6 @@
 ## What is the Data System ?
 
-The data system is the entry point for storing and retrieving data and files. This is the layer between Cozy applications and database
+The Data System is the entry point of Cozy Cloud applications for storing and retrieving data and files. This is the layer between Cozy applications and database
 
 ## Why is the Data System ?
 
