@@ -11,7 +11,7 @@ The Data System commands are available through a REST [[API]].
 
 ## Technos
 
-* Written with Coffeescript upon NodeJS
+* Written with [[Coffeescript|http://coffeescript.org/]] upon [[NodeJS|http://nodejs.org/]]
 * [[Cradle|https://github.com/cloudhead/cradle]] is the client used to connect to Database.
 * [[request-json|https://github.com/mycozycloud/request-json]] is the client used to connect to indexer.
 * Database is [[CouchDB|http://couchdb.apache.org/]]
