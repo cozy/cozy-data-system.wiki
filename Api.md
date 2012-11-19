@@ -28,13 +28,13 @@ Request API is used to retrieve documents depending on their properties through 
                                            startkey: returns only documents since this key
                                            endkey: returns only documents until this key
 
-    PUT /request/type/:req_name/          Create or update view corresponding to request name.
+    PUT /request/:type/:req_name/         Create or update view corresponding to request name.
                                           Params:
                                              map: map function
                                              reduce: reduce function (optional)
     PUT /request/:type/:req_name/destroy  Delete all docs that should be returned by this request. 
                                           Accept same params as POST /request/:req_name
-    DELETE /request/:req_name/            Delete view :req_name. Return 204 if it succeeds
+    DELETE /request/:type/:req_name/     Delete view :req_name. Return 204 if it succeeds
 
 
 ### API data/attachments
