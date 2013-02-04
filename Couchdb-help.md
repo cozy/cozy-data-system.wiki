@@ -4,14 +4,14 @@ For specific installation see this [[link|http://wiki.apache.org/couchdb/Install
 
     sudo apt-get install build-essential erlang libicu-dev libmozjs-dev libcurl4-openssl-dev
 
-    wget http://apache.mirrors.multidist.eu/couchdb/releases/1.2.0/apache-couchdb-1.2.0.tar.gz
-    tar -xzvf apache-couchdb-1.2.0.tar.gz
-    cd apache-couchdb-1.2.0
+    wget http://apache.mirrors.multidist.eu/couchdb/releases/1.2.1/apache-couchdb-1.2.1.tar.gz
+    tar -xzvf apache-couchdb-1.2.1.tar.gz
+    cd apache-couchdb-1.2.1
     ./configure
     make
     make install
-    rm -rf apache-couchdb-1.2.0
-    rm -rf apache-couchdb-1.2.0.tar.gz
+    rm -rf apache-couchdb-1.2.1
+    rm -rf apache-couchdb-1.2.1.tar.gz
 
     sudo adduser --system --home /usr/local/var/lib/couchdb --no-create-home --shell /bin/bash --group --gecos "CouchDB_Administrator" couchdb
     chown -R couchdb:couchdb /usr/local/etc/couchdb
