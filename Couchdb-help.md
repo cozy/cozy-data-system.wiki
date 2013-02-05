@@ -14,14 +14,14 @@ For specific installation see this [[link|http://wiki.apache.org/couchdb/Install
     rm -rf apache-couchdb-1.2.1.tar.gz
 
     sudo adduser --system --home /usr/local/var/lib/couchdb --no-create-home --shell /bin/bash --group --gecos "CouchDB_Administrator" couchdb
-    chown -R couchdb:couchdb /usr/local/etc/couchdb
-    chown -R couchdb:couchdb /usr/local/var/lib/couchdb
-    chown -R couchdb:couchdb /usr/local/var/log/couchdb
-    chown -R couchdb:couchdb /usr/local/var/run/couchdb
-    chmod 0770 /usr/local/etc/couchdb
-    chmod 0770 /usr/local/var/lib/couchdb
-    chmod 0770 /usr/local/var/log/couchdb
-    chmod 0770 /usr/local/var/run/couchdb
+    sudo chown -R couchdb:couchdb /usr/local/etc/couchdb
+    sudo chown -R couchdb:couchdb /usr/local/var/lib/couchdb
+    sudo chown -R couchdb:couchdb /usr/local/var/log/couchdb
+    sudo chown -R couchdb:couchdb /usr/local/var/run/couchdb
+    sudo chmod 0770 /usr/local/etc/couchdb
+    sudo chmod 0770 /usr/local/var/lib/couchdb
+    sudo chmod 0770 /usr/local/var/log/couchdb
+    sudo chmod 0770 /usr/local/var/run/couchdb
 
 Then use a daemon manager like upstart or Python Supervisor. Here is an configuration file *couchdb.conf* for Python Supervisor :
 
