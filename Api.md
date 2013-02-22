@@ -57,3 +57,38 @@ Request API is used to retrieve documents depending on their properties through 
                                         query: string search query
     DELETE /data/index/:id         Remove indexation for document :id
     DELETE /data/index/clear-all/  Clear all indexes
+
+
+### API account
+
+This API is used to manage accounts. An account must have a field 'pwd' that will be encrypt in the database.
+
+200 code is default success response. 404 is returned when corresponding document is not found and 500 is returned when server error occured. 
+
+    POST /account/                 Create a new account and assign it a new ID
+                                   The ID is sent as reponse with 201 as response code.
+    POST /account/:id/             Create a new account and assign it given ID
+                                   The ID is sent as reponse with 201 as response code.
+    GET /account/:id/              Find account with given ID in the database
+                                   The account is sent as response.
+    GET /account/exist/:id/        Check existence of account with given ID
+                                   The answer {exist: true/false} is sent.
+    PUT /account/:id/              Update account with given ID
+                                   Old version is overase by the new one.
+    PUT /account/merge/:id/        Update given fields of account with given ID
+    PUT /account/upsert/:id/       Update account with given ID if it exists
+                                   Create a new account if it doesn't exist, generate id automatically
+                                   201 as response code is sent in case of a creation
+    DELETE /account/:id/           Delete account with given ID
+                                   204 as response code is sent.
+
+
+### API accounts
+
+This API is used to manage keys that encrypt data of accounts.
+
+    POST /accounts/password/        Initialize keys with the cozy password 
+                                    The cozy password must be in the field 'pwd'
+    PUT /accounts/password/         Update keys with a change of the cozy password
+                                    The cozy password must be in the field 'pwd'
+    DELETE /accounts/               Delete keys                                   
