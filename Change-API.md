@@ -29,4 +29,4 @@ In your application, simply do :
 
 [pattern] can use a wildcard `*` : for example `*.create` , `note.*`, `*`.
 
-You can psubscribe to several patterns
+You can psubscribe to several patterns.
