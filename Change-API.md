@@ -17,6 +17,8 @@ The available channels are as follow :
     
     delete               id      Fired when a doc is deleted (even if not through the data-system)
 
+NB : when a doc is deleted from the data-system, both `docType.delete` and `delete` are fired.
+
 ### Usage
 In your application, simply do :
     ```coffeescript
