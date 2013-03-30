@@ -34,15 +34,24 @@ You can psubscribe to several patterns.
 
 ### Example
 Let's say we want to be informed of every note operation and task suppression
-    ```coffeescript
-    redis.on 'pmessage', (pattern, event, id) ->
-       if pattern is 'note.*'
-          if event is 'note.create'
-             Note.find id, (err, note) ->
-                # do stuff with note
-       else if event is 'task.delete'
-          # Task with id = id have been deleted
+    
+```coffeescript
+redis.on 'pmessage', (pattern, event, id) ->
+   if pattern is 'note.*'
+       if event is 'note.create'
+          Note.find id, (err, note) ->
+              # do stuff with note
+   else if event is 'task.delete'
+       # Task with id = id have been deleted
 
-    redis.psubscribe 'note.*'
-    redis.psubscribe 'task.delete'
-    ```
+redis.psubscribe 'note.*'
+redis.psubscribe 'task.delete'
+```
+
+You can also simply proxy to a socket.io server for real time client update
+    
+```coffeescript
+redis.on 'pmessage', (pattern, event, id) ->
+   io.sockets.emit event, id
+redis.psubscribe 'note.*'
+```
