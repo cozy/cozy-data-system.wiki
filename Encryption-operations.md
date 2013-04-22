@@ -30,6 +30,6 @@ When user forgets his password, slave key can't be decrypted since old master ke
 
 A new slave key is generated to encypt new data.
 
-Data have a witness which is a known string crypted like account password. If we can't decrypt correctly witness, data are corrupted. It is the case after a reset password since new slave key doesn't correspond to encryption of old data. 
+Data have a witness which is a known encrypted string like account password. If we can't decrypt correctly witness, data are corrupted. It is the case after a reset password since new slave key doesn't correspond to encryption of old data. 
 
 This operation is managed by the request `DELETE /accounts/reset`. 
