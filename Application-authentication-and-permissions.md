@@ -5,7 +5,7 @@ Applications are authenticated with a unique token. This token is genrated by [H
 Initialization of application authentication during installation:
 
 
-<center>![Cryptage](https://raw.github.com/poupotte/cozy-data-system/feature/docs/docs/authentication_installation.png)</center> 
+<center>![Cryptage](https://raw.github.com/mycozycloud/cozy-data-system/docs/docs/authentication_installation.png)</center> 
 
 
 Thus, data-system checks application authentication for each request.
@@ -15,5 +15,5 @@ Thus, data-system checks application authentication for each request.
 Application reports all docTypes that it needs in package.json.
 
 Initialization of application permissions during installation:
-<center>![Cryptage](https://raw.github.com/poupotte/cozy-data-system/feature/docs/docs/permissions_installation.png)</center> 
+<center>![Cryptage](https://raw.github.com/mycozycloud/cozy-data-system/docs/docs/permissions_installation.png)</center> 
 
