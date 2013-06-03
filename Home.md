@@ -18,6 +18,8 @@ It makes everything easier by providing a single API for all your data access an
 
 ### [[Encryption operations]]
 
+### [[Application authentication and permissions]]
+
 ### [[CouchDB Help]]
 
 ### [[Nodejs Help]]
