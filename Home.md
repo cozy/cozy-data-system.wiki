@@ -12,6 +12,8 @@ It makes everything easier by providing a single API for all your data access an
 
 ### [[Usage]]
 
+### [[Permissions]]
+
 ## How it's built ?
 
 ### [[Architecture]]
