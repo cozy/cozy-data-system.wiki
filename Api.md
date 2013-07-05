@@ -10,7 +10,7 @@ All data are written with JSON (request and response). 200 code is default succe
                             Doc is sent as reponse  {_id:<generated id>,...} with 201 as response code.
     POST /data/:id/         Create document and assign it given ID.
     PUT  /data/:id/ 	    Update document :id. Old version is fully overwrittend by the new one.
-    PUT  /data/upsert/:id/  Update or create, generate id automatically. 
+    PUT  /data/upsert/:id/  Update or create document equal to ID. 
                             201 response code is send in case of creation.
     DELETE /data/:id/       Delete document: id. 204 is returned when success occurs.
     PUT /data/merge/:id/    Update document: id only for given fields.
