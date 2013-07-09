@@ -32,7 +32,7 @@ Request API is used to retrieve documents depending on their properties through 
                                           Params:
                                              map: map function
                                              reduce: reduce function (optional)
-    PUT /request/:type/:req_name/destroy  Delete all docs that should be returned by this request. 
+    PUT /request/:type/:req_name/destroy/  Delete all docs that should be returned by this request. 
                                           Accept same params as POST /request/:req_name
     DELETE /request/:type/:req_name/     Delete view :req_name. Return 204 if it succeeds
 
